@@ -293,7 +293,7 @@ export default function DoctorsPage() {
         open={formOpen}
         onClose={() => setFormOpen(false)}
         title={editing ? `Edit ${editing.name}` : "Add Doctor"}
-        width="max-w-xl"
+        width="max-w-3xl"
       >
         <form onSubmit={handleSubmit} className="space-y-4">
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">

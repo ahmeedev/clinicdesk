@@ -341,11 +341,11 @@ export default function MedicinesPage() {
         open={formOpen}
         onClose={() => setFormOpen(false)}
         title={editing ? `Edit ${editing.name}` : "Add Medicine"}
-        width="max-w-xl"
+        width="max-w-3xl"
       >
         <form onSubmit={handleSubmit} className="space-y-4">
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-            <Field label="Medicine name" required className="sm:col-span-2">
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <Field label="Medicine name" required className="sm:col-span-2 lg:col-span-3">
               <input
                 className={inputCls}
                 value={form.name}
@@ -457,7 +457,7 @@ export default function MedicinesPage() {
         open={restocking !== null}
         onClose={() => setRestocking(null)}
         title={restocking ? `Restock ${restocking.name}` : "Restock"}
-        width="max-w-sm"
+        width="max-w-md"
       >
         <form onSubmit={handleRestock} className="space-y-4">
           <p className="text-sm text-slate-500">

@@ -19,7 +19,7 @@ export default function RootLayout({
           <div className="flex min-h-screen">
             <Sidebar />
             <main className="min-w-0 flex-1 px-4 py-6 sm:px-8 sm:py-8">
-              <div className="mx-auto max-w-6xl">
+              <div className="mx-auto max-w-[1600px]">
                 <HydrationGate>{children}</HydrationGate>
               </div>
             </main>
