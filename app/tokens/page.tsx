@@ -313,7 +313,7 @@ export default function TokensPage() {
               autoFocus
             />
           </Field>
-          <div className="grid grid-cols-2 gap-4">
+          <div className="grid grid-cols-2 gap-4 sm:grid-cols-3">
             <Field label="Age">
               <input
                 className={inputCls}
@@ -334,15 +334,15 @@ export default function TokensPage() {
                 <option>Other</option>
               </select>
             </Field>
+            <Field label="Phone" className="col-span-2 sm:col-span-1">
+              <input
+                className={inputCls}
+                value={form.phone}
+                onChange={(e) => setForm({ ...form, phone: e.target.value })}
+                placeholder="e.g. +92 300 1234567"
+              />
+            </Field>
           </div>
-          <Field label="Phone">
-            <input
-              className={inputCls}
-              value={form.phone}
-              onChange={(e) => setForm({ ...form, phone: e.target.value })}
-              placeholder="e.g. +92 300 1234567"
-            />
-          </Field>
           <Field label="Doctor" required>
             <select
               className={inputCls}

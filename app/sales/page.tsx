@@ -296,7 +296,7 @@ export default function SalesPage() {
         open={saleOpen}
         onClose={() => setSaleOpen(false)}
         title="New Sale"
-        width="max-w-4xl"
+        width="max-w-6xl"
       >
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-5">
           {/* Medicine picker */}
@@ -311,7 +311,7 @@ export default function SalesPage() {
                 autoFocus
               />
             </div>
-            <div className="max-h-80 space-y-1.5 overflow-y-auto rounded-xl border border-slate-200 p-2">
+            <div className="max-h-96 space-y-1.5 overflow-y-auto rounded-xl border border-slate-200 p-2">
               {searchResults.length === 0 && (
                 <p className="px-3 py-8 text-center text-sm text-slate-400">
                   No medicines found.
@@ -352,7 +352,7 @@ export default function SalesPage() {
               Cart ({cartDetails.reduce((n, l) => n + l.quantity, 0)} items)
             </p>
             <div className="rounded-xl border border-slate-200">
-              <div className="max-h-44 overflow-y-auto p-2">
+              <div className="max-h-60 overflow-y-auto p-2">
                 {cartDetails.length === 0 ? (
                   <p className="px-3 py-6 text-center text-sm text-slate-400">
                     Click a medicine to add it.

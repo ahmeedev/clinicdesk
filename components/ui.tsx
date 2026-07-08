@@ -164,7 +164,7 @@ export function Modal({
   title,
   children,
   footer,
-  width = "max-w-lg",
+  width = "max-w-2xl",
 }: {
   open: boolean;
   onClose: () => void;
@@ -182,7 +182,7 @@ export function Modal({
       }}
     >
       <div className={`my-4 w-full ${width} rounded-2xl bg-white shadow-2xl sm:my-8`}>
-        <div className="flex items-center justify-between border-b border-slate-200 px-6 py-4">
+        <div className="flex items-center justify-between border-b border-slate-200 px-6 py-4 sm:px-8">
           <h2 className="text-lg font-semibold text-slate-900">{title}</h2>
           <button
             type="button"
@@ -193,9 +193,9 @@ export function Modal({
             <X className="h-5 w-5" />
           </button>
         </div>
-        <div className="px-6 py-5">{children}</div>
+        <div className="px-6 py-5 sm:px-8 sm:py-6">{children}</div>
         {footer && (
-          <div className="flex flex-wrap items-center justify-end gap-3 border-t border-slate-200 px-6 py-4">
+          <div className="flex flex-wrap items-center justify-end gap-3 border-t border-slate-200 px-6 py-4 sm:px-8">
             {footer}
           </div>
         )}
